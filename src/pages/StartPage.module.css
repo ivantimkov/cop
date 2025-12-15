@@ -1,0 +1,66 @@
+/* фон */
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eef2f7, #dbe4f0);
+}
+
+/* картка */
+.card {
+  background: #ffffff;
+  padding: 32px 28px;
+  border-radius: 16px;
+  width: 320px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.4s ease;
+}
+
+/* заголовок */
+.title {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+/* user id */
+.userInfo {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+/* кнопки */
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* основна кнопка */
+.button {
+  height: 48px;
+  font-size: 16px;
+  border-radius: 10px;
+}
+
+/* друга кнопка */
+.buttonSecondary {
+  height: 48px;
+  font-size: 16px;
+  border-radius: 10px;
+  opacity: 0.9;
+}
+
+/* анімація */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,49 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #eef2f7, #dde6f0);
+}
+
+.card {
+  background: #ffffff;
+  padding: 28px 32px;
+  border-radius: 20px;
+  width: 420px;
+  text-align: center;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.4s ease;
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.stats {
+  text-align: left;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.stats p {
+  margin: 6px 0;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

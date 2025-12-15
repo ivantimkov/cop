@@ -1,0 +1,52 @@
+.card {
+  padding: 16px;
+  max-width: 320px;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  margin: 20px auto;
+  font-family: sans-serif;
+}
+
+.card h3 {
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.fieldGroup {
+  margin-bottom: 12px;
+}
+
+.fieldGroup label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.fieldGroup input,
+.fieldGroup select,
+.fieldGroup output {
+  width: 100%;
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.rangeOutput {
+  margin-top: 4px;
+  font-weight: bold;
+  text-align: right;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.err {
+  color: #d9534f;
+  font-size: 12px;
+  margin-top: 2px;
+}
